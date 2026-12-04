@@ -60,6 +60,8 @@ npm run start    # run the built app
 npm run lint     # eslint
 ```
 
+Cloudflare Workers Builds runs `pnpm run build` and then `npx wrangler deploy`. In Workers Builds, the build script creates the OpenNext Worker bundle before deployment.
+
 ## Stack
 
 - Next.js 16.2 (App Router, Turbopack)
