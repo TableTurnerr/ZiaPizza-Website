@@ -4,7 +4,6 @@
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  "build": { "command": "pnpm exec opennextjs-cloudflare build" },
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "ziapizza-website" }],
   "images": { "binding": "IMAGES" },
